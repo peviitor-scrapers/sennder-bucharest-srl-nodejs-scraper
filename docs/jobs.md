@@ -10,23 +10,15 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 5, STR SERG. NUTU ION, NR.44, ET.5 |
 | Website | [https://www.sennder.com](https://www.sennder.com) |
 | Careers | [https://www.sennder.com/open-positions](https://www.sennder.com/open-positions) |
-| Last Scraped | 2026-11-30 |
+| Last Scraped | 2026-12-02 |
 
-## Current Job Listings (4)
+## Current Job Listings (2)
 
-_Generated: 2026-11-30T17:56:34.710Z_
+_Generated: 2026-12-02T00:48:54.340Z_
 
 ### Senior GL Accountant 
 
 - **URL:** [https://jobs.gem.com/senndertechnologies-gmbh/am9icG9zdDo9mwpHZw2Ratp0K9fPstGL](https://jobs.gem.com/senndertechnologies-gmbh/am9icG9zdDo9mwpHZw2Ratp0K9fPstGL)
-- **Work Mode:** on-site
-- **Location:** Bucharest
-- **Tags:** finance 
-- **Status:** scraped
-
-### Internal Auditor 
-
-- **URL:** [https://jobs.gem.com/senndertechnologies-gmbh/am9icG9zdDrUf1YWr2z_G2mCizDn8vai](https://jobs.gem.com/senndertechnologies-gmbh/am9icG9zdDrUf1YWr2z_G2mCizDn8vai)
 - **Work Mode:** on-site
 - **Location:** Bucharest
 - **Tags:** finance 
@@ -38,12 +30,4 @@ _Generated: 2026-11-30T17:56:34.710Z_
 - **Work Mode:** hybrid
 - **Location:** Bucharest
 - **Tags:** global operations
-- **Status:** scraped
-
-### Risk & Control Lead 
-
-- **URL:** [https://jobs.gem.com/senndertechnologies-gmbh/am9icG9zdDqLbj-ebHFpYLbH-VKqJYTB](https://jobs.gem.com/senndertechnologies-gmbh/am9icG9zdDqLbj-ebHFpYLbH-VKqJYTB)
-- **Work Mode:** on-site
-- **Location:** Bucharest
-- **Tags:** finance 
 - **Status:** scraped
