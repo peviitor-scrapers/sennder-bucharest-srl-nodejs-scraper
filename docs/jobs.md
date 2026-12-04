@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 5, STR SERG. NUTU ION, NR.44, ET.5 |
 | Website | [https://www.sennder.com](https://www.sennder.com) |
 | Careers | [https://www.sennder.com/open-positions](https://www.sennder.com/open-positions) |
-| Last Scraped | 2026-12-03 |
+| Last Scraped | 2026-12-04 |
 
-## Current Job Listings (2)
+## Current Job Listings (3)
 
-_Generated: 2026-12-03T05:59:11.084Z_
+_Generated: 2026-12-04T06:39:28.849Z_
 
 ### Senior GL Accountant 
 
@@ -30,4 +30,12 @@ _Generated: 2026-12-03T05:59:11.084Z_
 - **Work Mode:** hybrid
 - **Location:** Bucharest
 - **Tags:** global operations
+- **Status:** scraped
+
+### Senior Accounting Specialist, General Ledger
+
+- **URL:** [https://jobs.gem.com/senndertechnologies-gmbh/am9icG9zdDpmrWI2ejURV7IHqN2seveE](https://jobs.gem.com/senndertechnologies-gmbh/am9icG9zdDpmrWI2ejURV7IHqN2seveE)
+- **Work Mode:** on-site
+- **Location:** Bucharest
+- **Tags:** finance 
 - **Status:** scraped
