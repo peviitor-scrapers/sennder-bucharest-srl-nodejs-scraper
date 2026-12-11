@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 5, STR SERG. NUTU ION, NR.44, ET.5 |
 | Website | [https://www.sennder.com](https://www.sennder.com) |
 | Careers | [https://www.sennder.com/open-positions](https://www.sennder.com/open-positions) |
-| Last Scraped | 2026-12-10 |
+| Last Scraped | 2026-12-11 |
 
 ## Current Job Listings (5)
 
-_Generated: 2026-12-10T21:42:56.696Z_
+_Generated: 2026-12-11T22:43:02.054Z_
 
 ### Senior GL Accountant 
 
@@ -48,7 +48,7 @@ _Generated: 2026-12-10T21:42:56.696Z_
 - **Tags:** finance 
 - **Status:** scraped
 
-### Freight Forwarder - Bucharest 
+### Transport Representative 
 
 - **URL:** [https://jobs.gem.com/senndertechnologies-gmbh/am9icG9zdDolcW1cUkt5kxhCAcetXgWQ](https://jobs.gem.com/senndertechnologies-gmbh/am9icG9zdDolcW1cUkt5kxhCAcetXgWQ)
 - **Work Mode:** on-site
