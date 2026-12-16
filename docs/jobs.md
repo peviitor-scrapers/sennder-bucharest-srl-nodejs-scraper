@@ -12,9 +12,9 @@
 | Careers | [https://www.sennder.com/open-positions](https://www.sennder.com/open-positions) |
 | Last Scraped | 2026-12-16 |
 
-## Current Job Listings (5)
+## Current Job Listings (4)
 
-_Generated: 2026-12-16T01:47:00.371Z_
+_Generated: 2026-12-16T16:32:43.017Z_
 
 ### Senior GL Accountant 
 
@@ -22,14 +22,6 @@ _Generated: 2026-12-16T01:47:00.371Z_
 - **Work Mode:** on-site
 - **Location:** Bucharest
 - **Tags:** finance 
-- **Status:** scraped
-
-### Junior Operations Support (09:00 to 18:00 & 10:00 to 19:00) - maternity cover 2 years
-
-- **URL:** [https://jobs.gem.com/senndertechnologies-gmbh/am9icG9zdDrQUOKzWkPtUqlrzEzrbDws](https://jobs.gem.com/senndertechnologies-gmbh/am9icG9zdDrQUOKzWkPtUqlrzEzrbDws)
-- **Work Mode:** hybrid
-- **Location:** Bucharest
-- **Tags:** global operations
 - **Status:** scraped
 
 ### Junior Operations Support (2 rotative shifts)
